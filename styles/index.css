@@ -1,0 +1,94 @@
+
+/* Body Styles */
+
+body {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    background-color: #F5F3EF;
+}
+
+/* Navbar Styles */
+
+.navbar {
+    background-color: #2F4F3E;
+    padding: 4px;
+}
+
+.navbar, .navbar h1, .navbar a {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+li {
+    list-style: none;
+    display: inline;
+    margin: 10px;
+    
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    margin-right: 20px;
+}
+
+a:hover {
+    color: #C56A3D;
+}
+
+/* Fakta styles */
+
+.fakta {
+    background-color: #E8E4DA;
+    border: 2px solid #C56A3D;
+    border-radius: 10px;
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: left;
+    font-family: 'Georgia', serif;
+}
+
+.fakta, .fakta h2 {
+    color: #2F4F3E;
+}
+
+.fakta p {
+    color: #1f1f1f;
+}
+
+/* Bilder styles */
+.bilder {
+    background-color: #E8E4DA;
+    border: 2px solid #C56A3D;
+    border-radius: 10px;
+    width: 64%;
+    margin: 20px auto;
+    padding: 20px;
+    font-family: 'Georgia', serif;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.bilder, .bilder h2 {
+    color: #2F4F3E;
+}
+
+.bilder img {
+    margin: 10px;
+}
+
+img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+
+/* Footer styles */
+
+footer {
+    background-color: #2F4F3E;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
